@@ -252,6 +252,30 @@ a:focus-visible {
   letter-spacing: -0.01em;
 }
 
+.interest-list {
+  display: grid;
+  gap: 16px;
+}
+
+.interest h3 {
+  margin: 0 0 2px;
+  font-size: 1rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.interest p {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.interest .interest-related {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
 .publication-list {
   display: grid;
   gap: 28px;
@@ -259,6 +283,7 @@ a:focus-visible {
 
 .publication {
   display: grid;
+  scroll-margin-top: calc(var(--nav-offset) + 20px);
   grid-template-columns: 250px minmax(0, 1fr);
   gap: 28px;
   align-items: start;
@@ -398,7 +423,7 @@ a:focus-visible {
 
 @media (max-width: 720px) {
   :root {
-    --nav-offset: 60px;
+    --nav-offset: 92px;
   }
 
   .nav {

@@ -21,13 +21,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body id="top">
   <header class="site-header">
     <nav class="nav" aria-label="Primary navigation">
       <a class="nav-name" href="#top">About</a>
       <div class="nav-links">
+        <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#education">Education</a>
         <a href="#teaching">Teaching</a>
@@ -50,9 +51,7 @@
           Before UCSD, I received my B.E. in Software Engineering from Zhejiang University.
         </p>
         <p>
-          My research focuses on <strong>LLM agents</strong> and <strong>benchmarking and evaluation</strong>. I am particularly
-          interested in building better agent systems and designing reliable benchmarks and
-          evaluation methods for measuring and understanding their capabilities.
+          My research focuses on <strong>LLM agents</strong> and <strong>benchmarking and evaluation</strong>.
         </p>
         <p>
           I am applying to PhD programs for Fall 2027 and am always happy to discuss research
@@ -89,6 +88,36 @@
       </figure>
     </section>
 
+    <section id="research" class="section" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research Interests</h2>
+
+      <div class="interest-list">
+        <div class="interest">
+          <h3>Self-Evolving Agents</h3>
+          <p>Building agents that accumulate knowledge from their past attempts and use it to keep improving, rather than starting from scratch on every task.</p>
+          <p class="interest-related">Related: <a href="#pub-meta-delta">Meta-Delta</a></p>
+        </div>
+
+        <div class="interest">
+          <h3>Benchmarking and Evaluation</h3>
+          <p>Understanding what benchmarks actually measure, and designing evaluations whose results are reliable and interpretable.</p>
+          <p class="interest-related">Related: <a href="#pub-benchmark">Benchmark Difficulty</a>, <a href="#pub-web-agents">Visual Attributes in Web Agents</a>, <a href="#pub-scilaws">SciLaws</a></p>
+        </div>
+
+        <div class="interest">
+          <h3>Chain-of-Thought Monitoring</h3>
+          <p>Studying whether a model's reasoning faithfully reflects its behavior, and how reasoning traces can help oversee increasingly capable models.</p>
+          <p class="interest-related">Related: <a href="#pub-monitorbench">MonitorBench</a></p>
+        </div>
+
+        <div class="interest">
+          <h3>Agent Memory Systems</h3>
+          <p>Designing how agents store, organize, and share memory over long horizons and across multiple agents.</p>
+          <p class="interest-related">Related: <a href="#pub-multi-agent-memory">Multi-Agent Memory</a></p>
+        </div>
+      </div>
+    </section>
+
     <section id="publications" class="section" aria-labelledby="publications-heading">
       <h2 id="publications-heading">Publications</h2>
 
@@ -108,7 +137,7 @@
         Omit the div and add class="publication no-thumb" for an entry without a thumbnail.
       -->
       <div class="publication-list">
-        <article class="publication">
+        <article id="pub-benchmark" class="publication">
           <div class="publication-thumb" aria-hidden="true">
             <img src="assets/images/publications/benchmark.jpg" alt="" width="800" height="289" loading="lazy" decoding="async">
           </div>
@@ -127,7 +156,7 @@
           </div>
         </article>
 
-        <article class="publication">
+        <article id="pub-meta-delta" class="publication">
           <div class="publication-thumb" aria-hidden="true">
             <img src="assets/images/publications/meta_delta.jpg" alt="" width="800" height="475" loading="lazy" decoding="async">
           </div>
@@ -138,7 +167,7 @@
           </div>
         </article>
 
-        <article class="publication">
+        <article id="pub-web-agents" class="publication">
           <div class="publication-thumb" aria-hidden="true">
             <img src="assets/images/publications/web_agents.jpg" alt="" width="800" height="467" loading="lazy" decoding="async">
           </div>
@@ -156,13 +185,13 @@
           </div>
         </article>
 
-        <article class="publication">
+        <article id="pub-multi-agent-memory" class="publication">
           <div class="publication-thumb" aria-hidden="true">
             <img src="assets/images/publications/multi_agent_memory.jpg" alt="" width="800" height="533" loading="lazy" decoding="async">
           </div>
           <div class="publication-body">
             <h3>Multi-Agent Memory from a Computer Architecture Perspective: Visions and Challenges Ahead</h3>
-            <p class="authors">Zhongming Yu, <strong>Naicheng Yu</strong>, Hejia Zhang, Wentao Ni, Yin Mingrui, Jiaying Yang, Yujie Zhao, Jishen Zhao</p>
+            <p class="authors">Zhongming Yu, <strong>Naicheng Yu</strong>, Hejia Zhang, Wentao Ni, Mingrui Yin, Jiaying Yang, Yujie Zhao, Jishen Zhao</p>
             <p class="venue">
               Architecture 2.0 Workshop, ASPLOS 2026
               <span class="venue-links">&middot;
@@ -172,7 +201,7 @@
           </div>
         </article>
 
-        <article class="publication">
+        <article id="pub-monitorbench" class="publication">
           <div class="publication-thumb" aria-hidden="true">
             <img src="assets/images/publications/monitorbench.jpg" alt="" width="800" height="672" loading="lazy" decoding="async">
           </div>
@@ -189,7 +218,7 @@
           </div>
         </article>
 
-        <article class="publication">
+        <article id="pub-scilaws" class="publication">
           <div class="publication-thumb" aria-hidden="true">
             <img src="assets/images/publications/scilaws.jpg" alt="" width="800" height="567" loading="lazy" decoding="async">
           </div>
